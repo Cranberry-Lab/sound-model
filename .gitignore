@@ -1,0 +1,18 @@
+# --- Large originals: exceed GitHub's 100 MB/file limit ---
+# Keep them locally; distribute via GitHub Releases or external storage.
+# The quantized models/*.tflite ARE committed (each <= 30 MB, no LFS needed).
+models/*.hdf5
+
+# --- ESC-50 audio dataset (~845 MB, public) ---
+# Do not commit; download separately (see README "데이터 준비").
+data/
+
+# --- Feature caches / pickles ---
+*.dat
+*.pkl
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
