@@ -1,0 +1,7 @@
+fold,model_variant,tflite_checkpoint,hdf5_size_mb,tflite_size_mb,accuracy_original_float32,accuracy_tflite_int8
+0,EfficientNetB5,0_EF_ESC50_0.9075_model_B5.tflite,344.7,30.4,0.9075,0.8950
+1,EfficientNetB5,1_EF_ESC50_0.9000_model_B5.tflite,344.7,30.4,0.9000,0.8675
+2,EfficientNetB4,2_EF_ESC50_0.8975_model_B4.tflite,214.4,19.1,0.8975,0.8875
+3,EfficientNetB5,3_EF_ESC50_0.9100_model_B5.tflite,344.7,30.4,0.9100,0.9075
+4,EfficientNetB5,4_EF_ESC50_0.8850_model_B5.tflite,344.7,30.4,0.8850,0.8800
+mean,EfficientNetB4/B5,,1593.3,140.9,0.9000,0.8875

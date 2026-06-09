@@ -1,0 +1,17 @@
+# --- Inference on the quantized TFLite models (lightweight path) ---
+# Feature extraction (WAV -> 3-channel log-mel spectrogram):
+numpy
+librosa
+tqdm
+# TFLite inference needs ONE of the following:
+#   - tflite-runtime  (smallest; preferred automatically if installed)
+#   - tensorflow>=2.4  (full TF; its tf.lite.Interpreter is used as a fallback)
+tensorflow>=2.4
+
+# --- One-time HDF5 -> TFLite conversion (optional; code/convert_to_tflite.py) ---
+# The bundled models/*.hdf5 are Keras 2.4 checkpoints saved by the qubvel
+# `efficientnet` package. Re-converting them needs the legacy Keras 2 loader and
+# h5py, run with TF_USE_LEGACY_KERAS=1. Verified with tensorflow 2.18 + tf_keras 2.18.
+tf_keras
+h5py
+efficientnet
