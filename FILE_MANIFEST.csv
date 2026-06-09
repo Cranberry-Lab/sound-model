@@ -1,7 +1,9 @@
 relative_path,kind,size_bytes,is_symlink,target
 .gitignore,.gitignore,468,0,
-FILE_MANIFEST.csv,FILE_MANIFEST.csv,781,0,
-README.md,README.md,7845,0,
+DEPLOY.md,DEPLOY.md,5664,0,
+FILE_MANIFEST.csv,FILE_MANIFEST.csv,836,0,
+LICENSE,LICENSE,11357,0,
+README.md,README.md,3462,0,
 code/convert_to_tflite.py,code,4641,0,
 code/esc50_pipeline.py,code,21537,0,
 code/main.py,code,4930,0,
